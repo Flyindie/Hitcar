@@ -1,0 +1,45 @@
+.member-account{
+    background-color: #F8F3EB;
+    font-size: 16px;
+    color: #2F2F2F;
+    height: 63px;
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    margin: 15px 0px;
+}
+.member-account img{
+    padding: 0px 15px;
+}
+.member-menu{
+    background-color:#F8F3EB;
+    border-radius: 15px;
+}
+.member-container{
+    padding: 5px 20px;
+    display: flex;
+    flex-direction: column;
+}
+.member-menu button{
+    font-size: 20px;
+    color: #000000;
+    background-color: transparent;
+    display: flex;
+    font-weight: 600;
+    padding: 10px 0px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.myBooking-btn{
+    border: none;
+    border-bottom: 1.5px solid #D9D9D9;
+}
+.account-btn{
+    border: none;
+}
+.member-menu button:hover {
+    color: #A27100;
+}
+.member-menu button.active {
+    color: #A27100;
+}

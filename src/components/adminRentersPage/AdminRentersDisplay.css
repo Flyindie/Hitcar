@@ -1,0 +1,208 @@
+.adminRenters-display{
+    border: 1.5px solid #FFFFFF66;
+    background-color: #00000014;
+    border-radius: 20px;
+    backdrop-filter: blur(25.2px);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.adminRenters-headerContainer{
+    width: 95%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1.5px solid #D9D9D9;
+    margin-bottom: 15px;
+}
+.adminRenters-header{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 22px;
+}
+.adminRenters-addBtn{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+.adminRenters-addBtn:hover{
+    background-color: #45a049;
+}
+.adminRenters-listContainer{
+    width: 95%;
+}
+.adminRenters-columnContainer{
+    border-radius: 15px;
+    border: 1px solid #ffffff62;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 120px;
+    margin: 10px 0px;
+    padding: 15px;
+    background-color: #ffffff0a;
+}
+.adminRenters-columnHeader{
+    display: flex;
+    align-items: center;
+}
+.adminRenters-columnImg{
+    height: 80px;
+    width: auto;
+    margin-right: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.adminRenters-column-header{
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.adminRenters-column-detail{
+    color: #CCCCCC;
+    font-size: 14px;
+    margin: 3px 0;
+}
+.adminRenters-actions{
+    display: flex;
+    gap: 10px;
+}
+.adminRenters-editBtn, .adminRenters-deleteBtn{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+.adminRenters-editBtn{
+    background-color: #2196F3;
+    color: white;
+}
+.adminRenters-editBtn:hover{
+    background-color: #0b7dda;
+}
+.adminRenters-deleteBtn{
+    background-color: #f44336;
+    color: white;
+}
+.adminRenters-deleteBtn:hover{
+    background-color: #da190b;
+}
+
+/* Modal Styles */
+.adminRenters-modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.adminRenters-modalContent{
+    background-color: #2F2F2F;
+    border-radius: 15px;
+    padding: 30px;
+    width: 90%;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+.adminRenters-modalHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 15px;
+}
+.adminRenters-modalHeader h2{
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 700;
+}
+.adminRenters-closeBtn{
+    background: none;
+    border: none;
+    color: #FFFFFF;
+    font-size: 32px;
+    cursor: pointer;
+    line-height: 1;
+}
+.adminRenters-closeBtn:hover{
+    color: #f44336;
+}
+.adminRenters-formGrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.adminRenters-formGroup{
+    display: flex;
+    flex-direction: column;
+}
+.adminRenters-formGroup label{
+    color: #FFFFFF;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+.adminRenters-formGroup input{
+    padding: 12px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background-color: #1a1a1a;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+.adminRenters-formGroup input:focus{
+    outline: none;
+    border-color: #4CAF50;
+}
+.adminRenters-formActions{
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+}
+.adminRenters-cancelBtn, .adminRenters-submitBtn{
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+.adminRenters-cancelBtn{
+    background-color: #666;
+    color: white;
+}
+.adminRenters-cancelBtn:hover{
+    background-color: #555;
+}
+.adminRenters-submitBtn{
+    background-color: #4CAF50;
+    color: white;
+}
+.adminRenters-submitBtn:hover{
+    background-color: #45a049;
+}

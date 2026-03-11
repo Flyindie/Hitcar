@@ -1,0 +1,65 @@
+.memberList-display{
+    border: 1.5px solid #FFFFFF66;
+    background-color: #00000014;
+    border-radius: 20px;
+    backdrop-filter: blur(25.2px); 
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.memberList-headerContainer{
+    width: 95%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1.5px solid #D9D9D9;
+    margin-bottom: 15px;
+}
+.memberList-header{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 22px;
+}
+.memberList-columnContainer{
+    border-radius: 15px;
+    border: 1px solid #ffffff62;
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    height: 82px;
+    margin: 7.5px 0px;
+}
+.memberList-columnHeader{
+    display: flex;
+    margin-left: 15px;
+    align-items: center;
+}
+.memberList-columnIcon{
+    margin-right: 15px;
+}
+.memberList-columnImg{
+    height: 54px;
+    width: auto;
+    margin-right: 15px;
+}
+.memberList-column-Coin{
+    height: 21px;
+    width: auto;
+    margin-right: 5px;
+}
+.memberList-column-header{
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 16px;
+}
+.memberList-column-number{
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 18px;
+}
+.memberList-column-coinBox{
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+}

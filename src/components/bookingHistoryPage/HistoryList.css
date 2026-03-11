@@ -1,0 +1,191 @@
+
+.historyList-header{
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF;
+    margin: 25px 0px;
+}
+.historyList-header h1{
+    font-weight: 700;
+    font-size: 32px;
+}
+.historyList-input{
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    width: 288px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 10px;
+}
+.historyList-header input{
+    font-size: 16px;
+    margin-right: 10px;
+    background-color: transparent;
+    width: 118px;
+    border: none;
+}
+.historyList-header input:focus{
+    outline: none;
+}
+.historyList-header input::placeholder{
+    color: #FFFFFFBF;
+}
+
+
+
+.historyList-container{
+    border: 1.5px solid #FFFFFF66;
+    background-color: #00000014;
+    backdrop-filter: blur(25.2px); 
+    border-radius: 20px;
+}
+.historyList-container-core{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 15px 0px;
+}
+.historyList-cell{
+    border: 1.5px solid #FFFFFF66;
+    border-radius: 15px;
+    width: 95%;
+    margin: 7px 0px;
+}
+.historyList-cell-upper{
+    display: flex;
+    justify-content: space-between;
+}
+.historyList-cell-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.historyList-cell-header img{
+    width: 25px;
+    height: auto;
+    margin-left: 18px;
+}
+.historyList-cell-header p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-left: 15px;
+}
+.historyList-cell-header a{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-left: 5px;
+}
+.historyList-cell-btn{
+    background-color: #F8F3EB;
+    border: none;
+    border-radius: 10px;
+    width: 119px;
+    height: 35px;
+    color: #A27100;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 15px 18px 15px 10px;
+    cursor: pointer;
+}
+.historyList-cell-btn:hover{
+    background-color: #A27100;
+    color: #F8F3EB;
+}
+
+.historyList-last-em{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.historyList-last-em p{
+    color: #FFFFFFBF;
+    font-weight: 400;
+    font-size: 14px;
+    margin-top: 18px;
+}
+.historyList-last-em button{
+    background-color: #F8F3EB;
+    border-radius: 10px;
+    border: none;
+    width: 178px;
+    height: 46px;
+    color: #A27100;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 18px;
+    cursor: pointer;
+}
+.historyList-last-em button:hover{
+    background-color: #A27100;
+    color: #F8F3EB;
+}
+
+
+.BookingDetails-container-his{
+    border-top: 1.5px solid #F2F5FC;
+}
+.BookingDetails-header-his{
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 400;
+    font-size: 16px;
+    margin: 0px 20px;
+    border-bottom: 1.5px solid #F2F5FC
+}
+.BookingDetails-headerDetail-his{
+    display: flex;
+    align-items: center;
+    padding: 25px 0px;
+}
+.BookingDetails-headerDetail-his span{
+    padding-left:10px;
+}
+.BookingDetails-header-his a{
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 16px;
+}
+.BookingDetails-container-his{
+    margin: 0px 20px;
+    color: #FFFFFF;
+}
+.BookingDetails-airport-his{
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0px 12px 0px;
+}
+.BookingDetails-airport-his h2{
+    font-size: 22px;
+    font-weight: 700;
+}
+.BookingDetails-airport-his h3{
+    font-size: 20px;
+    font-weight: 700;
+}
+.BookingDetails-info-his{
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.BookingDetails-info-cell-his{
+    margin: 14px;
+}
+.BookingDetails-info-cell-his h3{
+    font-size: 14px;
+    font-weight: 600;
+    padding-bottom: 5px;
+}
+.BookingDetails-info-cell-his p{
+    font-size: 12px;
+    font-weight: 400;
+    color: #FFFFFFCC;
+}

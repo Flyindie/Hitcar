@@ -1,0 +1,60 @@
+.filter{
+    background-color: #FFFFFF;
+
+    height: 486px;
+    border-radius: 15px;
+    font-family: "Outfit", sans-serif;
+    color: #2F2F2F;
+    
+}
+.filter-container{
+    padding: 15px 10px;
+}
+.filter-container div h3{
+    font-size: 16px;
+}
+.filter-header{
+    border-bottom: 1px solid #F8F3EB;
+    padding-bottom: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    padding-left: 5px;
+}
+.filter-grid button{
+    border: none;
+    background-color: #F8F3EB;
+    border-radius: 7px;
+    width: 105px;
+    min-height: 33px;
+    font-size: 14px;
+}
+.filter-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    place-items: center;
+    padding-block: 10px;
+}
+.filter-grid button:hover{
+    cursor: pointer;
+}
+
+.Seats{
+    padding-top: 5px;
+    padding-inline: 5px;
+    border-bottom: 1px solid #F8F3EB;
+}
+.Energy-Source{
+    padding-top: 5px;
+    padding-inline: 5px;
+    border-bottom: 1px solid #F8F3EB;
+}
+.Drivetrain{
+    padding-top: 5px;
+    padding-inline: 5px;
+}
+
+.filter-grid button.active {
+    background: linear-gradient(135deg, #B8860B 0%, #c4941d 100%);
+    color: white;
+}

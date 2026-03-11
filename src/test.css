@@ -1,0 +1,116 @@
+   .card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+     
+      /* position: relative; */
+    }
+
+    .location-section {
+      position: relative;
+      padding-left: 32px;
+
+    }
+
+    .location-section::before {
+      content: '';
+      position: absolute;
+      left: 7px;
+      top: 4px;
+      bottom: -4px;
+      width: 2px;
+     
+      background: linear-gradient(to bottom, #d0d0d0 0%, #d0d0d0 100%);
+    }
+
+    .location-section.end::before{
+      display: none;
+    }
+
+    .location-icon {
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 16px;
+      height: 16px;
+      background: #b0b0b0;
+      border-radius: 50%;
+    }
+
+    .location-icon.end {
+      top: auto;
+      bottom: 4px;
+    }
+
+    .location-title {
+      font-size: 24px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 12px;
+    }
+
+    .location-time {
+      font-size: 15px;
+      color: #666;
+      margin-bottom: 4px;
+    }
+
+    .location-place {
+      font-size: 15px;
+      color: #666;
+    }
+
+    .divider {
+      height: 1px;
+      background: #e5e5e5;
+      margin: 24px 0;
+    }
+
+    .change-link {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 24px;
+      text-decoration: none;
+      color: #2563eb;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .change-link:hover {
+      color: #1d4ed8;
+    }
+
+    .edit-icon {
+      width: 20px;
+      height: 20px;
+      position: relative;
+    }
+
+    .edit-icon::before {
+      content: '';
+      position: absolute;
+      width: 12px;
+      height: 2px;
+      background: currentColor;
+      transform: rotate(-45deg);
+      top: 9px;
+      left: 4px;
+    }
+
+    .edit-icon::after {
+      content: '';
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(-45deg);
+      top: 10px;
+      left: 1px;
+    }
+

@@ -1,0 +1,13 @@
+.adminCarsPage-backGround {
+    background-color: #5a574f;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 20px;
+    padding: 124px 15% 0 15%;
+    position: relative;
+    min-height: 100vh;
+}
+.adminCarsPage-container {
+    position: relative;
+    z-index: 1;
+}

@@ -1,0 +1,24 @@
+.adminListPage-backGround {
+    background-color: #5a574f;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 20px;
+    padding: 124px 15% 0 15%;
+    position: relative;
+    min-height: 100vh;
+}
+.thecar-background {
+    position: absolute;
+    top: 60%;
+    left: 12%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+.adminListPage-container {
+    position: relative;
+    z-index: 1;
+}
+.admin-sideBar {
+    position: relative;
+    z-index: 1;
+}

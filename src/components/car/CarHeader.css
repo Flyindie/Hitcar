@@ -1,0 +1,94 @@
+.car-header-container {
+    background-color: white;
+    border-radius: 15px;
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.w {
+    width: 100%;
+}
+
+.car-header-container .list {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(10px, 1fr));
+    padding: 0 40px;
+}
+
+.car-sl {
+    margin: 20px 0px 20px 20px;
+    text-align: center;
+    border: 2px solid white;
+    border-right-color: #F2F5FC;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    cursor: pointer;
+    
+    /* แก้ไขตรงนี้ - ให้ขนาดคงที่ */
+    box-sizing: border-box;
+    min-height: 120px; /* กำหนดความสูงขั้นต่ำ */
+}
+
+.car-sl.selected {
+    background-color: #A27100;
+    border: 2px solid #A27100;
+    border-radius: 15px;
+}
+
+.car-sl.selected p {
+    color: white !important;
+}
+
+.car-sl:hover {
+    border-radius: 15px;
+    border: 2px solid #A27100 !important;
+}
+
+.car-sl:nth-of-type(5) {
+    border-right-color: white;
+    margin-right: 20px;
+}
+
+.car-sl p:nth-of-type(1) {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.car-sl p:nth-of-type(2) {
+    font-size: 15px;
+    color: #6B7280;
+}
+
+.car-header-container .btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+}
+
+.car-header-container .btn:nth-of-type(2) {
+    right: 10px;
+}
+
+.car-header-container .btn:nth-of-type(1) {
+    left: 10px;
+}
+
+.car-header-container .btn {
+    width: 48px;
+    height: 58px;
+    cursor: pointer;
+}
+
+.car-header-container .btn:hover {
+    color: #A27100;
+}
+
+.car-header-container .btn.disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    pointer-events: none;
+}

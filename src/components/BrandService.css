@@ -1,0 +1,39 @@
+.BrandService{
+    border-radius: 20px 20px 0 0;
+    background-color: #F8F3EB;
+    font-family: "Outfit", sans-serif;
+}
+.container{
+    margin-inline: 180px;
+}
+.Service-header{
+    font-style: Bold;
+    font-size: 48px;
+    color: #2F2F2FF0;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+
+.box-company{
+    display: grid;
+    grid-template-columns: repeat(7,1fr); 
+    grid-template-rows: auto; 
+    border-bottom: 1px solid #2F2F2F;
+
+   
+}
+.box-company img{
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    margin-bottom: 3rem;
+    
+
+}
+.container-company{
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+    
+}

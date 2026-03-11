@@ -1,0 +1,367 @@
+.CarDetail-container {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+
+}
+
+.booking-confirmed {
+    color: #2F2F2F;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    padding-top: 20px;
+    margin-left: 20px;
+}
+.bookingCF-Header {
+    padding-left: 15px;
+    margin-bottom: 10px;
+}
+.bookingCF-container{
+    padding-left: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+.gray-subHeader{
+    color: #6B7280;
+    font-size: 16px;
+    font-weight: 400;
+}
+.bookingCF-Info{
+    margin-left: 5px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #2F2F2F;
+}
+.bookingCF-img{
+    margin-left: 10px;
+    margin-right: 20px;
+}
+.bookingCF-pin-container{
+    border-left: 1px solid #C2C2C2;
+}
+.bookingCF-pin{
+    color: #A27100;
+    font-weight: 700;
+    font-size: 16px;
+    margin-left: 20px;
+}
+
+
+
+.carHeader {
+    display: flex;
+    padding-top: 20px;
+}
+
+.grid-left h1 {
+    font-size: 28px;
+}
+
+.car-details h1 {
+    margin-bottom: 15px;
+}
+
+.carType {
+    background-color: #F7EFC9;
+    border-radius: 5px;
+    width: 139px;
+    height: 23px;
+    align-items: center;
+    justify-items: center;
+    margin-left: 20px;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.carName {
+    font-weight: 700;
+    font-size: 18px;
+    padding: 0px 10px;
+    color: #2F2F2F;
+}
+
+.carInfo {
+    display: flex;
+    align-items: center;
+    padding: 15px 0px 10px 0px;
+}
+
+.carInfo-detail {
+    padding-left: 30px;
+}
+
+.carInfo-detail span {
+    padding-left: 10px;
+}
+
+.CarDetail-img {
+    padding: 0px 20px;
+}
+
+.car-container-page {
+    background-color: #F8F3EB;
+    border-radius: 20px;
+    margin-top: -20px;
+    padding: 2rem 10rem;
+    display: grid;
+    grid-template-columns: auto 420px;
+    gap: 25px;
+}
+
+
+
+.Pickup-Dropoff {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+}
+
+.Pickup-header {
+    color: #2F2F2F;
+
+    font-weight: 700;
+    padding: 15px 20px;
+}
+.Pickup-container-two {
+    display: flex;
+    padding: 0px 0px 15px 20px;
+    align-items: center;
+}
+.Pickup-container-two p{
+    color: #A27100;
+    font-size: 12px;
+    font-weight: 400;
+    padding-right: 3px;
+}
+.newPickup-container {
+    display: flex;
+    padding: 20px 0px;
+    margin: 0px 20px 20px 20px;
+}
+.newPickup-center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.newPickup-drop-off{
+    display: flex;
+    flex-direction: column;
+    align-items:flex-end;
+}
+.newPicup-date{
+    color: #2F2F2F;
+    font-weight: 600;
+    font-size: 20px;
+    margin-top: 5px;
+}
+.flex-colum{
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #F2F5FC;
+}
+.black-subHeader{
+    color: #2F2F2F;
+    font-size: 16px;
+    font-weight: 600;
+    padding-left: 5px;
+}
+.pickup-title{
+    color: #6B7280;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+}
+
+
+
+
+.box-bt {
+    margin-bottom: 10px;
+}
+
+.car-details {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.name-input {
+    margin-top: 10px;
+    flex: 1;
+}
+
+.input-box input {
+    border: 0;
+}
+
+.input-box input:focus {
+    outline: none;
+}
+
+.input-box {
+    /* border: 1px solid black; */
+    position: relative;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+.input-box label {
+    position: absolute;
+    top: 0;
+    transform: translateY(-50%);
+    background-color: white;
+}
+
+.box-pr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.box-pr:nth-of-type(3) {
+    margin-top: 40px;
+}
+
+.Privacy {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+
+}
+
+.Privacy-container {
+    font-size: 14px;
+    font-weight: 400;
+    color: #2F2F2F;
+    padding: 23px;
+}
+
+.Privacy-container a {
+    color: #A27100;
+}
+
+.Privacy-container button {
+    background-color: #A27100;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #FFFFFF;
+    min-height: 47px;
+    width: 100%;
+}
+
+.Privacy-Middle-Paragraft {
+    margin: 15px 0px;
+}
+
+
+
+.bookingInfo-details-container{
+    background-color: #FFFFFF;
+    border-radius: 15px;
+}
+.bookingInfo-details-header{
+    color: #2F2F2F;
+    font-weight: 600;
+    font-size: 24px;
+    padding: 20px 15px 0px 20px;
+
+}
+
+.bookingInfo-details-grid{
+    margin-top: 6px;
+    margin-left: 20px;
+    padding-bottom: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+.bookingInfo-subHeader{
+    color: #6B7280;
+    font-size: 14px;
+    font-weight: 400;
+}
+.bookingInfo-info{
+    color: #2F2F2F;
+    font-weight: 600;
+    font-size: 14px;
+    padding-left: 12px;
+}
+.bookingconfirm-back{
+    width: 100%;
+    height: 54px;
+    background-color: #A27100;
+    border-radius: 10px;
+    border: none;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 30px;
+}
+.bookingconfirm-back:hover{
+    cursor: pointer;
+    background-color: #b88101;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 16px rgba(184, 134, 11, 0.3);
+}
+
+.Total-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+}
+.Total-card-top{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1.5px dashed #D9D9D9;
+    padding-bottom: 15px;
+}
+.Total-card-flexEnd{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.Total-card-header{
+    color: #2F2F2F;
+    font-weight: 700;
+    font-size: 20px;
+}
+.Total-card-price{
+    color: #2F2F2F;
+    font-size: 19px;
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+.Total-card-info{
+    color: #2F2F2F;
+    font-weight: 400;
+    font-size: 14px;
+}
+.add-padding{
+    padding-left: 10px;
+}
+.Total-card-subHeader{
+    color: #2F2F2F;
+    font-size: 14px;
+    font-weight: 600;
+}
+.Total-card-down{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+.total-card-title{
+    color: #6B7280;
+    font-weight: 400;
+    font-size: 10px;
+    margin-top: 3px;
+}
+.total-card-titlePrice{
+    color: #2F2F2F;
+    font-size: 14px;
+    font-weight: 400;
+}

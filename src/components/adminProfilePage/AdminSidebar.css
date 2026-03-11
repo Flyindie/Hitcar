@@ -1,0 +1,47 @@
+.admin-account {
+    background-color: #f8f3eb;
+    font-size: 16px;
+    color: #2f2f2f;
+    height: 63px;
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    margin: 15px 0px;
+}
+.admin-account img {
+    padding: 0px 15px;
+}
+.admin-menu {
+    background-color: #f8f3eb;
+    border-radius: 15px;
+}
+.admin-sidebar-container {
+    padding: 5px 20px;
+    display: flex;
+    flex-direction: column;
+}
+.admin-btn {
+    font-size: 20px;
+    color: #000000;
+    background-color: transparent;
+    display: flex;
+    font-weight: 600;
+    padding: 10px 0px;
+    transition: all 0.3s ease;
+}
+.admin-btn:hover {
+    color: #A27100;
+}
+.admin-btn.active {
+    color: #A27100;
+    background-color: #e8e3db;
+}
+.admin-top-btn {
+    border: none;
+    border-bottom: 1.5px solid #d9d9d9;
+    cursor: pointer;
+}
+.admin-buttom-btn {
+    border: none;
+    cursor: pointer;
+}

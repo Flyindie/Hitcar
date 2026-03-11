@@ -1,0 +1,60 @@
+.BookingNavbar-header{
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF;
+    margin: 25px 0px;
+}
+.BookingNavbar-header h1{
+    font-weight: 700;
+    font-size: 32px;
+}
+.BookingNavbar-input{
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    width: 288px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 10px;
+}
+.BookingNavbar-header input{
+    font-size: 16px;
+    margin-right: 10px;
+    background-color: transparent;
+    width: 118px;
+    border: none;
+    color: white;
+}
+.BookingNavbar-header input:focus{
+    outline: none;
+}
+.BookingNavbar-header input::placeholder{
+    color: #FFFFFFBF;
+}
+.BookingNavbar-menu{
+    background-color: #F8F3EB;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+}
+.BookingMenu-btn{
+    font-size: 20px;
+    font-weight: 700;
+    background-color: transparent;
+  
+    height: 45px;
+    margin: 15px 10px;
+    border: none;
+}
+.BookingMenu-btn.active{
+    background-color: #A27100;
+    border-radius: 10px;
+    color: #FFFFFF;
+}
+.wall{
+    border: 0.5px solid #6B7280;
+    width: 0px;
+    height: 50%;
+}

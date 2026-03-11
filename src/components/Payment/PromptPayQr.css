@@ -1,0 +1,112 @@
+.payment-modal-overlay {
+    position: absolute;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.493);
+    inset: 0;
+    z-index: 10;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.payment-card {
+    background-color: white;
+    color: black;
+    width: 643px;
+    border-radius: 15px;
+}
+
+.payment-card .header-logo-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-inline: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.payment-card .payment-amount {
+    font-size: 26px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.payment-card p {
+    color: #6B7280;
+    font-size: 12px;
+}
+
+.payment-time-limit {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.qr-code-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-block: 15px;
+    margin-inline: 20px;
+}
+
+.qr-code-section span {
+    color: #6B7280;
+}
+
+.payment-card .instruction-title {
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.bank-selection-box {
+    background-color: #F2F5FC;
+    padding: 15px;
+    display: flex;
+    border-radius: 15px;
+    align-items: center;
+    margin-top: 15px;
+    margin-inline: 20px;
+}
+
+.bank-selection-box span:nth-of-type(1) {
+    color: #6B7280;
+    margin-right: 15px;
+}
+
+.bank-selection-box span:nth-of-type(2) {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+}
+
+.payment-confirmation-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.payment-confirmation-section button {
+    color: #2763DA;
+    background-color: white;
+    border: 1px solid #2763DA;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.payment-instructions {
+    margin-top: 15px;
+    padding: 20px;
+    border-radius: 0 0 20px 20px;
+    text-align: left;
+}

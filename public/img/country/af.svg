@@ -1,0 +1,14 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect y="5.71429" width="40" height="28.5714" rx="4" fill="white"/>
+<mask id="mask0_886_4750" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="5" width="40" height="30">
+<rect y="5.71429" width="40" height="28.5714" rx="4" fill="white"/>
+</mask>
+<g mask="url(#mask0_886_4750)">
+<rect x="19.0476" y="5.71429" width="20.9524" height="28.5714" fill="#1AB11F"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 34.2857H13.3333V5.71429H0V34.2857Z" fill="#262626"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M13.3333 34.2857H26.6667V5.71429H13.3333V34.2857Z" fill="#DC0D18"/>
+<path opacity="0.75" d="M16.1905 19.0476C16.1905 20.4559 16.9546 21.6857 18.0909 22.345" stroke="white" stroke-width="2.66667" stroke-linecap="round"/>
+<path opacity="0.75" d="M22.0498 22.2592C23.108 21.5824 23.8095 20.3969 23.8095 19.0476" stroke="white" stroke-width="2.66667" stroke-linecap="round"/>
+<ellipse cx="20" cy="18.0952" rx="1.90476" ry="2.85714" fill="white" fill-opacity="0.5"/>
+</g>
+</svg>

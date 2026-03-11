@@ -1,0 +1,28 @@
+.info-container{
+    display: flex;
+    justify-content: space-around;
+}
+.info-opject{
+    margin-block: 40px;
+    max-width: 200px;
+    color: #2F2F2FF0;
+}
+.info-opject h2{
+    font-style: Bold;
+    font-size: 20px;
+}
+.info-container p{
+    font-size: 14px;
+}
+.info-payment{
+    margin-block: 40px;
+    font-style: Regular;
+    font-size: 16px;
+    color: #6B7280;
+}
+
+.contact-img{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}

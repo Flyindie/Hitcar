@@ -1,0 +1,33 @@
+.AdminAccount-backGround {
+    background-color: #5a574f;
+    padding: 124px 15% 0 15%;
+    position: relative;
+    min-height: 100vh;
+}
+.thecar-background {
+    position: absolute;
+    top: 60%;
+    left: 12%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+.admin-sideBar{
+    z-index: 10;
+}
+.Admin-profile-container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Admin-profile-container a {
+    color: #ffffff;
+    font-weight: 400;
+}
+.Admin-profile-title {
+    color: #ffffffbf;
+    font-size: 14px;
+    margin: 30px 0px;
+    margin-left: 5px;
+}

@@ -1,0 +1,99 @@
+.createAccount-background-div{
+    height: 100vh;
+}
+.createAccount-background{
+    background-color: #FFFFFF;
+    max-width: 450px;
+    width: 100%;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.createAccount-symbolBox{
+    width: 90%;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.createAccount-header{
+    color: #2F2F2F;
+    font-weight: 700;
+    font-size: 26px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.createAccount-textBox{
+    border: 1px solid #2F2F2F;
+    border-radius: 10px;
+    position: relative;
+    height: 55px;
+    width: 85%;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.createAccount-placeholder:focus{
+    outline: none;
+}
+.createAccount-label{
+    color: #2F2F2F;
+    font-size: 14px;
+    font-weight: 400;
+    background-color:#FFFFFF;
+    position: absolute;
+    left: 15px;
+    top: 0px;
+    transform: translateY(-50%);
+    padding: 0px 5px;
+}
+.createAccount-placeholder{
+    border: none;
+    background-color: transparent;
+    margin-left: 15px;
+}
+.createAccount-message{
+    width: 80%;
+    color: #2F2F2F;
+    font-weight: 400;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+.createAccount-button{
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #B8860B 0%, #d89e0d 100%);
+    color: #FFFFFF;
+    height: 55px;
+    width: 85%;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.createAccount-button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(184, 134, 11, 0.3);
+}
+.createAccount-paragraph{
+    width: 80%;
+    color: #6B7280B2;
+    font-size: 12px;
+    font-weight: 400;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+.createAccount-paragraph a{
+    color: #6B7280B2;
+    font-size: 12px;
+    font-weight: 400;
+}
+.createAccount-symbolBox img{
+    cursor: pointer;
+}

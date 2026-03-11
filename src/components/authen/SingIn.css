@@ -1,0 +1,115 @@
+.singin-background-div{
+    height: 100vh;
+}
+.singin-background{
+    background-color: #FFFFFF;
+    max-width: 450px;
+    width: 100%;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+/* .home-page::before{
+    content: '';
+    background-color: #00000058;
+    position: absolute;
+    width: 100%;height: 100%;
+} */
+.singin-close-btn{
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.singin-close-btn:hover{
+    cursor: pointer;
+}
+.singin-flex-right{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+.singin-header{
+    color: #2F2F2F;
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.singin-textBox{
+    border: 1px solid #2F2F2F;
+    border-radius: 10px;
+    position: relative;
+    height: 55px;
+    width: 85%;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.singin-label{
+    color: #2F2F2F;
+    font-size: 14px;
+    font-weight: 400;
+    background-color:#FFFFFF;
+    position: absolute;
+    left: 15px;
+    top: 0px;
+    transform: translateY(-50%);
+    padding: 0px 5px;
+}
+.singin-placeholder{
+    border: none;
+    background-color: transparent;
+    margin-left: 15px;
+}
+.singin-placeholder:focus{
+    outline: none;
+}
+.singin-button{
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #B8860B 0%, #d89e0d 100%);
+    color: #FFFFFF;
+    height: 55px;
+    width: 85%;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.singin-button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(184, 134, 11, 0.3);
+}
+.singin-createAccount{
+    width: 85%;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+}
+.singin-createAccount span{
+    color: #6B7280B2;
+}
+.singin-createAccount a{
+    color: #2763DA;
+    margin-left: 7px;
+}
+.singin-paragraph{
+    width: 80%;
+    color: #6B7280B2;
+    font-size: 12px;
+    font-weight: 400;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+.singin-paragraph a{
+    color: #6B7280B2;
+    font-size: 12px;
+    font-weight: 400;
+}

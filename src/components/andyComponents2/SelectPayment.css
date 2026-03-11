@@ -1,0 +1,232 @@
+.center-payments-box {
+    background-color: #F8F3EB;
+    border-radius: 20px 20px 0 0;
+    color: #2F2F2F;
+    margin-top: -1.5rem;
+    padding-inline: 8rem;
+    flex: 1;
+}
+
+.SelectPayment-background {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    transform: translateY(-17%);
+}
+
+.Select-Method {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+}
+
+.Select-Method-container {
+    padding: 0px 30px;
+}
+
+.Select-Method-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+
+.Select-Method-header h1 {
+    font-weight: 700;
+    font-size: 26px;
+}
+
+.Select-Method-p {
+    color: #6B7280;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.Select-Method-time {
+    font-weight: 600;
+    font-size: 14px;
+    padding-left: 5px;
+}
+
+.checkbox-Form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container {
+    border: 1px solid #6B7280;
+    border-radius: 10px;
+    background: linear-gradient(to right,
+            #FFCC0033 0%,
+            #FFEB9B1A 64%,
+            #FFFFFF 100%);
+    margin: 10px 0px;
+}
+input[type="radio"] {
+  accent-color: #A27100;
+  cursor: pointer;
+}
+
+.checkbox-Payment {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    font-size: 20px;
+    height: 68px;
+}
+
+.checkbox-Payment p {
+    color: #6B7280;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.checkbox-header {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-header input {
+    margin: 0px 15px;
+    width: 25px;
+    height: 25px;
+}
+
+.checkbox-img {
+    padding-right: 20px;
+}
+
+.Payment-submit {
+    border: none;
+    background: linear-gradient(135deg, #B8860B 0%, #d89e0d 100%);
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 10px;
+    width: 100%;
+    height: 54px;
+    margin: 27px 0px;
+    cursor: pointer;
+}
+.Payment-submit:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(184, 134, 11, 0.3);
+}
+
+.bookPrice {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    height: 111px;
+}
+
+.bookPrice-container {
+    padding: 15px 20px;
+}
+
+.bookPrice-topSide {
+    border-bottom: 1px dashed #D9D9D9;
+}
+
+.bookPrice-header {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.total-bookPrice {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.total-bookPrice h3 {
+    font-weight: 700;
+    font-size: 26px;
+}
+
+.total-bookPrice h4 {
+    font-weight: 500;
+    font-size: 26px;
+}
+
+.card-number{
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #D9D9D9;
+    font-size: 20px;
+    margin-bottom: 15px;
+    background-color: white;
+}
+
+.card-number::placeholder {
+    font-size: 20px;
+    color: #aaa;
+    font-weight: 500;
+}
+
+.show-payment{
+    margin: 15px 15px 0 15px;
+}
+
+.card-number:focus{
+    outline: none;
+}
+
+.h-con{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.bank-selected{
+    background-color: white;
+    width: 77%;
+    border-radius: 10px;
+    border: 1px solid #A27100;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    position: relative;
+    user-select: none;
+    
+
+}
+
+.bank-container{
+    margin: 0 0 20px 20px;
+
+    
+}
+
+.bank-name{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 600;
+  
+}
+
+.bank-list{
+   background-color: white;
+    width: 77%;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    transform: translateY(115%);
+    border-radius: 10px;
+   padding-bottom: 20px;
+    user-select: none;
+}
+
+.bank-list .list{
+    
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+    gap: 15px;
+    font-weight: 600;
+    padding: 20px 20px 0px 20px;
+}

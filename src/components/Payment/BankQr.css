@@ -1,0 +1,115 @@
+.qrcode-container{
+    position: absolute;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.493);
+    inset: 0;
+    z-index: 10;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.payment-header{
+    background-color: white;
+    color: black;
+    width: 643px;
+    border-radius: 15px;
+}
+
+.payment-header .logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-inline: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.payment-header .price{
+    font-size: 26px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.payment-header p{
+    color: #6B7280;
+    font-size: 12px;
+}
+
+.time-payment{
+    text-align: center;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.con-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    background-color: #F8F3EB;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-block: 15px;
+    margin-inline: 20px;
+}
+
+.con-img span{
+    color: #6B7280;
+}
+
+.payment-header .txt-qr{
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.back-selected{
+    background-color: #F8F3EB;
+    padding: 15px;
+    display: flex;
+    border-radius: 15px;
+    align-items: center;
+    margin-top: 15px;
+    margin-inline: 20px;
+}
+
+.back-selected span:nth-of-type(1){
+    color: #6B7280;
+    margin-right: 15px;
+}
+
+.back-selected span:nth-of-type(2){
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+}
+
+.confirm-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.confirm-box button{
+    color: #A27100;
+    background-color: white;
+    border: 1px solid #A27100;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.details-payment{
+    margin-top: 15px;
+    background-color: #F2F5FC;
+    padding: 20px;
+    border-radius: 0 0 20px 20px;
+    text-align: left;
+}

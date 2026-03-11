@@ -1,0 +1,395 @@
+.adminMembers-display{
+    border: 1.5px solid #FFFFFF66;
+    background-color: #00000014;
+    border-radius: 20px;
+    backdrop-filter: blur(25.2px);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.adminMembers-headerContainer{
+    width: 95%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1.5px solid #D9D9D9;
+    margin-bottom: 15px;
+    padding: 0 10px;
+}
+.adminMembers-header{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 22px;
+}
+.adminMembers-searchInput{
+    padding: 10px 15px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background-color: #1a1a1a;
+    color: #FFFFFF;
+    font-size: 14px;
+    width: 300px;
+}
+.adminMembers-searchInput:focus{
+    outline: none;
+    border-color: rgb(255, 204, 0);
+}
+.adminMembers-listContainer{
+    width: 95%;
+}
+.adminMembers-columnContainer{
+    border-radius: 15px;
+    border: 1px solid #ffffff62;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 120px;
+    margin: 10px 0px;
+    padding: 15px;
+    background-color: #ffffff0a;
+}
+.adminMembers-columnHeader{
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+.adminMembers-columnImg{
+    height: 80px;
+    width: 80px;
+    margin-right: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.adminMembers-columnInfo{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.adminMembers-column-header{
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.adminMembers-column-detail{
+    color: #CCCCCC;
+    font-size: 14px;
+    margin: 2px 0;
+}
+.adminMembers-status{
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 12px;
+    display: inline-block;
+    margin-top: 5px;
+    width: fit-content;
+}
+.adminMembers-status-active{
+    background-color: #4CAF50;
+    color: #FFF;
+}
+.adminMembers-status-inactive{
+    background-color: #FFA500;
+    color: #000;
+}
+.adminMembers-status-suspended{
+    background-color: #FF9800;
+    color: #FFF;
+}
+.adminMembers-status-banned{
+    background-color: #f44336;
+    color: #FFF;
+}
+.adminMembers-actions{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 100%;
+}
+.adminMembers-makeAdminBtn{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s;
+    background-color: rgb(255, 204, 0);
+    color: #212121;
+}
+.adminMembers-makeAdminBtn:hover{
+    background-color: #e71203;
+    color: #ffffff;
+}
+.adminMembers-viewBtn,
+.adminMembers-editBtn,
+.adminMembers-toggleBtn,
+.adminMembers-deleteBtn{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s;
+    min-width: 90px;
+}
+.adminMembers-viewBtn{
+    background-color: transparent;
+    color: rgb(255, 204, 0);
+    border: 1px solid rgb(255, 204, 0);
+}
+.adminMembers-viewBtn:hover{
+    background-color: rgb(255, 204, 0);
+    color: #ffffff;
+}
+.adminMembers-editBtn{
+    background-color: #2196F3;
+    color: white;
+}
+.adminMembers-editBtn:hover{
+    background-color: #0b7dda;
+}
+.adminMembers-toggleBtn{
+    color: white;
+}
+.adminMembers-toggleBtn.active{
+    background-color: #FF9800;
+}
+.adminMembers-toggleBtn.active:hover{
+    background-color: #F57C00;
+}
+.adminMembers-toggleBtn.inactive{
+    background-color: #4CAF50;
+}
+.adminMembers-toggleBtn.inactive:hover{
+    background-color: #45a049;
+}
+.adminMembers-deleteBtn{
+    background-color: #f44336;
+    color: white;
+}
+.adminMembers-deleteBtn:hover{
+    background-color: #da190b;
+}
+.adminMembers-noData{
+    text-align: center;
+    color: #CCCCCC;
+    padding: 40px;
+    font-size: 16px;
+}
+
+/* Modal Styles */
+.adminMembers-modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.adminMembers-modalContent{
+    background-color: #2F2F2F;
+    border-radius: 15px;
+    padding: 30px;
+    width: 90%;
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+.adminMembers-modalHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid rgb(255, 204, 0);
+    padding-bottom: 15px;
+}
+.adminMembers-modalHeader h2{
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 700;
+}
+.adminMembers-closeBtn{
+    background: none;
+    border: none;
+    color: #FFFFFF;
+    font-size: 32px;
+    cursor: pointer;
+    line-height: 1;
+}
+.adminMembers-closeBtn:hover{
+    color: #f44336;
+}
+
+/* View Mode Styles */
+.adminMembers-viewContent{
+    color: #FFFFFF;
+}
+.adminMembers-profileHeader{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+}
+.adminMembers-profileImg{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgb(255, 204, 0);
+}
+.adminMembers-profileHeader h3{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.adminMembers-viewSection{
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    border-left: 4px solid rgb(255, 204, 0);
+}
+.adminMembers-viewSection h3{
+    color: rgb(255, 204, 0);
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+.adminMembers-viewSection p{
+    margin: 8px 0;
+    font-size: 15px;
+    color: #CCCCCC;
+}
+.adminMembers-viewSection strong{
+    color: #FFFFFF;
+    margin-right: 10px;
+}
+.adminMembers-badge-active{
+    background-color: rgb(255, 204, 0);
+    color: #FFF;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.adminMembers-badge-inactive{
+    background-color: #FFA500;
+    color: #000;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.adminMembers-badge-suspended{
+    background-color: #FF9800;
+    color: #FFF;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.adminMembers-badge-banned{
+    background-color: #f44336;
+    color: #FFF;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.adminMembers-viewActions{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.adminMembers-editFromViewBtn{
+    padding: 12px 30px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+.adminMembers-editFromViewBtn:hover{
+    background-color: #0b7dda;
+}
+
+/* Form Styles */
+.adminMembers-formGrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.adminMembers-formGroup{
+    display: flex;
+    flex-direction: column;
+}
+.adminMembers-formGroup label{
+    color: #FFFFFF;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+.adminMembers-formGroup input,
+.adminMembers-formGroup select{
+    padding: 12px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background-color: #1a1a1a;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+.adminMembers-formGroup input:disabled{
+    background-color: #333;
+    cursor: not-allowed;
+}
+.adminMembers-formGroup input:focus,
+.adminMembers-formGroup select:focus{
+    outline: none;
+    border-color: rgb(255, 204, 0);
+}
+.adminMembers-formActions{
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+}
+.adminMembers-cancelBtn, .adminMembers-submitBtn{
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+.adminMembers-cancelBtn{
+    background-color: #666;
+    color: white;
+}
+.adminMembers-cancelBtn:hover{
+    background-color: #555;
+}
+.adminMembers-submitBtn{
+    background-color: rgb(255, 204, 0);
+    color: white;
+}
+.adminMembers-submitBtn:hover{
+    background-color: rgb(255, 204, 0);
+}

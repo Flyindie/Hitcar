@@ -1,0 +1,159 @@
+.addmin-infoBox-background{
+    border: 1.5px solid #FFFFFF66;
+    border-radius: 20px;
+    backdrop-filter: blur(25.2px); 
+    background-color: #00000014;
+    margin-top: 20px;
+}
+.addmin-infoBox-container{
+    padding: 20px;
+}
+.addmin-infoBox-header{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 22px;
+    padding-bottom: 20px;
+}
+.addmin-infoBox-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.addmin-infoBox-cell{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ffffff38;
+    border-radius: 15px;
+    height: 82px;
+}
+.ab-cell-container{
+    padding: 15px;
+}
+.ab-cell-header-block{
+    padding-bottom: 5px;
+}
+.ab-cell-header{
+    color: #FFFFFF80;
+    padding-left: 10px;
+}
+.ab-cell-info{
+    color: #FFFFFF;
+    font-size: 16px;
+}
+.ab-cell-link{
+    color: #FFCC00;
+    font-size: 16px;
+    margin-right: 20px;
+    text-decoration: none;
+}
+.ab-cell-btn{
+    color: #A27100;
+    font-size: 16px;
+    background-color: #F8F3EB;
+    border: none;
+    border-radius: 10px;
+    width: 50px;
+    height: 35px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+.ab-cell-btn:hover{
+    background-color: #A27100;
+    color: #F8F3EB;
+}
+
+
+.adminProfile-background{
+    border: 1.5px solid #FFFFFF66;
+    border-radius: 20px;
+    margin-top: 20px;
+    backdrop-filter: blur(25.2px); 
+    background-color: #00000014;
+}
+.adminProfile-header{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 22px;
+    padding-top: 15px;
+    padding-left: 15px;
+}
+.adminProfile-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 40px;
+    margin-right: 30px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.adminProfile-info{
+    border: 1px solid #ffffff5d;
+    border-radius: 15px;
+    height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 500;
+    width: 75%;
+}
+.adminProfile-btn{
+    border: none;
+    background-color: #F8F3EB;
+    color: #A27100;
+    font-size: 16px;
+    font-weight: 500;
+    width: 146px;
+    height: 35px;
+    border-radius: 10px;
+    margin-left: 40px;
+    margin-bottom: 40px;
+    cursor: pointer;
+}
+.adminProfile-btn:hover{
+    background-color: #A27100;
+    color: #F8F3EB;
+}
+.adminProfile-image{
+    width: 18px;
+    height: auto;
+    margin-right: 20px;
+}
+.adminProfile-text{
+    margin-left: 20px;
+}
+.adminProfile-name{
+    padding-bottom: 10px;
+}
+.addmin-linkAct-header{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 22px;
+    padding-bottom: 10px;
+}
+.addmin-linkAct-title{
+    color: #FFFFFF80;
+    font-weight: 400;
+    font-size: 16px;
+    padding-bottom: 15px;
+}
+.ab-cell-contact{
+    padding: 15px;
+    display: flex;
+    align-items: center;
+}
+.ab-cell-contact img{
+    margin-right: 15px;
+}
+.ab-link-btn{
+    color: #2763DA;
+    font-size: 16px;
+    background-color: #F2F5FC;
+    border: none;
+    border-radius: 10px;
+    width: 71px;
+    height: 35px;
+    margin-right: 20px;
+}
